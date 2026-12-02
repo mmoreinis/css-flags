@@ -1,0 +1,41 @@
+.header {
+    text-align:center;
+}
+
+a {
+    display:block;
+    width:100%;
+    text-align:center;
+}
+.flag {
+  width:900px;
+  height:600px;
+  margin:auto;
+}
+
+.little-stripe {
+    height:100%;
+    width:25%;
+    float:left;
+}
+.big-stripe {
+    height:100%;
+    width:50%;
+    float:left;
+    text-align:center;
+}
+.navy {
+    background:#002674;
+}
+
+.yellow {
+    background:#fcd022;
+}
+.green {
+    background:#007c2e;
+}
+
+.diamonds {
+height:50%;
+width:100%;
+}
