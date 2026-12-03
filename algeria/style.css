@@ -1,0 +1,38 @@
+.header {
+    text-align:center;
+}
+
+a {
+    display:block;
+    width:100%;
+    text-align:center;
+}
+.flag {
+  width:900px;
+  height:600px;
+  margin:auto;
+  position:relative;
+  border:7px;
+  border-color: black;
+  border-style:solid;
+}
+
+.stripe {
+    width: 50%;
+    height:100%;
+    float:left;
+}
+.white {
+    background-color:#FFFFFF;
+}
+.green{
+    background-color:#009A44
+}
+img{
+    display: block;
+    height:300px;
+    position:absolute;
+    border-radius: 100px;
+    top:150px;
+    left:304px;
+}
