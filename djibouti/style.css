@@ -1,0 +1,30 @@
+.header {
+    text-align:center;
+}
+
+a {
+    display:block;
+    width:100%;
+    text-align:center;
+}
+.flag{
+    width:900px;
+    height:600px;
+    margin:auto;
+    box-sizing: border-box;
+    position: relative;
+    border-style: solid;
+    border-width: 300px;
+    border-left-width: 450px;
+    border-left-color: #FFFFFF;
+    border-bottom-color: #12AD2B;
+    border-top-color: #6AB2E7;
+    border-right: none;
+}
+.star{
+    top: -85px;
+    left: -400px;
+    position: absolute;
+    width: 150px;
+    height: 150px;
+}
